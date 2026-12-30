@@ -66,21 +66,110 @@
 
 Hotelzify provides a commission‑free booking engine, AI‑driven revenue management and a 24/7 AI voice and WhatsApp concierge for hotels. Their platform helps properties increase direct bookings, optimize pricing and automate guest communication, positioning itself as a modern hospitality technology solution.
 
-**Areas:** Company
+**Areas:** Booking Engine · Revenue Management · AI Concierge · Direct Booking
 
 ## Hotelzify on APIs.io
 
 Everything profiled for Hotelzify is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/hotelzify-com/](https://apis.io/providers/hotelzify-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Hotelzify Muse API](https://apis.io/apis/hotelzify-com/hotelzify-com-muse-api/) — The Muse API from Hotelzify, for muse.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Hotelzify Agentic Access](https://apis.io/agentic-access/hotelzify-com/hotelzify-com-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Hotelzify Com Context](https://apis.io/jsonld/hotelzify-com/hotelzify-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Hotelzify API Rules](https://apis.io/rules/hotelzify-com/hotelzify-com-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Hotelzify Domain Security](https://apis.io/security/hotelzify-com/hotelzify-com-domain-security/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://hotelzify.com/)
+- [Documentation](https://dev.hotelzify.com/)
+- [Blog](https://hotelzify.com/blog)
+- [Terms of service](https://hotelzify.com/terms-conditions)
+- [Privacy policy](https://hotelzify.com/privacy-policy)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/hotelzify-com/](https://apis.io/providers/hotelzify-com/).
+**Kin Score 35.7** — thin · rubric 0.45.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 55.4 |
+| Contract quality | 59.5 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 11.6 |
+| Access clarity | 17.0 |
+
+**Agent readiness 40.6** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | — |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | near-conformant (partial credit) |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+
+**Regulatory alignment 15.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/hotelzify-com/](https://apis.io/providers/hotelzify-com/).
 
 ## How this profile is made
 
